@@ -29,3 +29,5 @@
 帳號：329-1-073654-9 Swift Code：SCBLHKHHXXX 
 4. 港幣支票 支票抬頭：新紀元周刊出版社有限公司 New Epoch Weekly Publisher Limited
 請寄到：香港荃灣白田壩街5-21號 嘉力工業中心B座3樓25 香港電話：852-2730-2380 香港傳真：852-2399-0060
+
+<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg" width="100%"></a>
