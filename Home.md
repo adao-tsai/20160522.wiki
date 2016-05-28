@@ -10,9 +10,21 @@
 
 #【最新出版】新紀元叢書——中國大變動系列
 <p>投資如下棋，最怕下了險棋，錯當好局。中國政局變化連動經濟大地震，密切追蹤第一手深度報導</p>
+[點圖進入書城](http://shop.epochweekly.com)
+
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads2.jpg"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads2.jpg"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads3.jpg"></a>
 
+
+#【訂購方式】港澳大陸訂閱
+1. 信用卡「傳真刷卡」請填信用卡表格（上方PDF訂閱單），連同訂閱單傳真到 886-2-2949-3250 
+2. 信用卡「線上刷卡」請上網 http://epochweekly.com/b5/subscribe.htm 
+3. 匯款
+銀行：Standard Chartered Bank 　Bank Code : 003 
+戶口：New Epoch weekly Publisher Limited 
+帳號：329-1-073654-9 Swift Code：SCBLHKHHXXX 
+4. 港幣支票 支票抬頭：新紀元周刊出版社有限公司 New Epoch Weekly Publisher Limited
+請寄到：香港荃灣白田壩街5-21號 嘉力工業中心B座3樓25 香港電話：852-2730-2380 香港傳真：852-2399-0060
