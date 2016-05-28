@@ -1,5 +1,5 @@
 ![新紀元書城](https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg)
-# 新紀元周刊 每週三出刊 
+# 【新紀元周刊】每週三出刊 
 <a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://images.epochweek.com/483/cover.jpg"></a>
 <a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://images.epochweek.com/482/cover.jpg"></a>
 <a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://images.epochweek.com/481/cover.jpg"></a>
