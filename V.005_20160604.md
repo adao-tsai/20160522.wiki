@@ -24,7 +24,6 @@
 <a href="http://shop.epochweekly.com/tw/book/周永康重要黨羽揭秘-7518137"><img  border="0"  width="130"  alt="周永康重要黨羽揭秘" title="周永康重要黨羽揭秘" src="http://epochweekly.ten01.net//uploads/covers/content_77-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/周黨反攻大動作-61265772"><img  border="0"  width="130"  alt="周黨反攻大動作" title="周黨反攻大動作" src="http://epochweekly.ten01.net//uploads/covers/content_76-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/中共活摘器官-40473187"><img  border="0"  width="130"  alt="中共活摘器官" title="中共活摘器官" src="http://epochweekly.ten01.net//uploads/covers/content_75-2016-02-11.jpg" /></a>
-
 <a href="http://shop.epochweekly.com/tw/book/周永康垮台全程大揭密-73274864"><img  border="0"  width="130"  alt="周永康垮台全程大揭密" title="周永康垮台全程大揭密" src="http://epochweekly.ten01.net//uploads/covers/content_73-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/周永康垮臺驚天內幕-77636680"><img  border="0"  width="130"  alt="周永康垮臺驚天內幕--暗殺習近平另有圖謀" title="周永康垮臺驚天內幕--暗殺習近平另有圖謀" src="http://epochweekly.ten01.net//uploads/covers/content_72-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/習王李激戰江澤民-73467771"><img  border="0"  width="130"  alt="習王李激戰江澤民 - 太子黨們在「前後三十年互不否定」背後大打出手" title="習王李激戰江澤民 - 太子黨們在「前後三十年互不否定」背後大打出手" src="http://epochweekly.ten01.net//uploads/covers/content_71-2016-02-16.jpg" /></a>
@@ -37,7 +36,6 @@
 <a href="http://shop.epochweekly.com/tw/book/即將爆發的中國大革命-68880132"><img  border="0"  width="130"  alt="即將爆發的中國大革命" title="即將爆發的中國大革命" src="http://epochweekly.ten01.net//uploads/covers/content_64-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/薄熙來王立軍案被掩藏內幕-84382038"><img  border="0"  width="130"  alt="薄熙來王立軍案被掩藏的內幕" title="薄熙來王立軍案被掩藏的內幕" src="http://epochweekly.ten01.net//uploads/covers/content_63-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/即將爆發的中國大革命-68880132"><img  border="0"  width="130"  alt="即將爆發的中國大革命" title="即將爆發的中國大革命" src="http://epochweekly.ten01.net//uploads/covers/content_64-2016-02-16.jpg" /></a>
-
 <a href="http://shop.epochweekly.com/tw/book/習近平元年殺機四伏-45270042"><img  border="0"  width="130"  alt="習近平元年殺機四伏" title="習近平元年殺機四伏" src="http://epochweekly.ten01.net//uploads/covers/content_82-2016-02-16.bmp" /></a>
 <a href="http://shop.epochweekly.com/tw/book/十八大中南海新權貴-7836667"><img  border="0"  width="130"  alt="十八大中南海新權貴" title="十八大中南海新權貴" src="http://epochweekly.ten01.net//uploads/covers/content_60-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/薄谷開來案中奇案-53063660"><img  border="0"  width="130"  alt="薄谷開來案中奇案" title="薄谷開來案中奇案" src="http://epochweekly.ten01.net//uploads/covers/content_59-2016-02-16.jpg" /></a>
