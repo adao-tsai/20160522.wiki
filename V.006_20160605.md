@@ -47,8 +47,8 @@
 
 
 <a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://www.epochweekly.com/github/wiki/images/banner_header_481.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/483/index.htm"><img src="http://images.epochweek.com/484/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/482/index.htm"><img src="http://images.epochweek.com/483/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/481/index.htm"><img src="http://images.epochweek.com/482/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/480/index.htm"><img src="http://images.epochweek.com/481/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/479/index.htm"><img src="http://images.epochweek.com/480/cover.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/484/"><img src="http://images.epochweek.com/484/cover.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/483/"><img src="http://images.epochweek.com/483/cover.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/482/"><img src="http://images.epochweek.com/482/cover.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/481/"><img src="http://images.epochweek.com/481/cover.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/480/"><img src="http://images.epochweek.com/480/cover.jpg"></a>
