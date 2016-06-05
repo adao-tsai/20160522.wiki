@@ -15,7 +15,7 @@
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg" width="100%"></a>
 
-<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads2.jpg"></a>
+<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads1.jpg"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg" width="100%"></a>
 
