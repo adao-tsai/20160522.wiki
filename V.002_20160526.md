@@ -11,7 +11,7 @@
 <p>投資如下棋，最怕下了險棋，錯當好局。中國政局變化連動經濟大地震，密切追蹤第一手深度報導......【最新出版】<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop">進入書城</a></p>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://www.epochweekly.com/github/wiki/images/AD_Book_20160529.jpg"></a>
-<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads2.jpg"></a>
+<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://images.epochweekly.com/book_ads1.jpg"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg" width="100%"></a>
 
