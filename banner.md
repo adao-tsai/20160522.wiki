@@ -1,0 +1,5 @@
+![](http://www.epochweekly.com/github/20160522/code/20160522-gh-pages/images/header_bookshop_20160605-C.jpg)
+![](http://www.epochweekly.com/github/20160522/code/20160522-gh-pages/images/header_bookshop_20160605-D.jpg)
+![](http://www.epochweekly.com/github/20160522/code/20160522-gh-pages/images/header_bookshop_20160609-C.jpg)
+![](http://www.epochweekly.com/github/20160522/code/20160522-gh-pages/images/header_bookshop_20160609-D.jpg)
+![](http://www.epochweekly.com/github/20160522/code/20160522-gh-pages/images/header_bookshop_20160609-E.jpg)
