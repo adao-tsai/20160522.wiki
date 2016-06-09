@@ -60,10 +60,3 @@
 <a href="http://shop.epochweekly.com/tw/book/中南海政治海嘯大揭秘-下-46857856" target="_blank"><img border="0"  width="130"  alt="中南海政治海嘯全程大揭秘（下） 鮮為人知的胡錦濤「奪位戰」"  title="中南海政治海嘯全程大揭秘（下） 鮮為人知的胡錦濤「奪位戰」" src="http://epochweekly.ten01.net//uploads/covers/content_58-2016-02-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/中南海政治海嘯大揭秘-上-87220062" target="_blank"><img border="0"  width="130"  alt="中南海政治海嘯全程大揭秘（上） 習近平接班前的政變秘聞" title="中南海政治海嘯全程大揭秘（上） 習近平接班前的政變秘聞" src="http://epochweekly.ten01.net//uploads/covers/content_57-2016-02-11.jpg" /></a>
 
-
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://www.epochweekly.com/github/wiki/images/banner_header_481.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/484/"><img src="http://images.epochweek.com/484/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/483/"><img src="http://images.epochweek.com/483/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/482/"><img src="http://images.epochweek.com/482/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/481/"><img src="http://images.epochweek.com/481/cover.jpg"></a>
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/b5/480/"><img src="http://images.epochweek.com/480/cover.jpg"></a>
