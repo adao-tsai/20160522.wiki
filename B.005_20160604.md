@@ -1,4 +1,4 @@
-<a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://www.epochweekly.com/github/wiki/images/header_bookshop_20160604.jpg"></a>
+<a href="http://d2yo55qh5v3h5b.cloudfront.net/"><img src="http://www.epochweekly.com/github/20160522/wiki/images/header_bookshop_20160604.jpg"></a>
 
 <a href="http://shop.epochweekly.com/tw/book/習近平軍改揭秘-6035271" target="_blank"><img border="0"  width="130"  alt="習近平軍改揭秘" title="習近平軍改揭秘" src="http://epochweekly.ten01.net//uploads/covers/content_87-2016-04-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/習近平大外交背後政治廝殺-40688583" target="_blank"><img border="0"  width="130"  alt="習近平大外交背後的政治廝殺" title="習近平大外交背後的政治廝殺" src="http://epochweekly.ten01.net//uploads/covers/content_85-2016-03-20.jpg" /></a>
