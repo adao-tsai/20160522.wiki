@@ -1,8 +1,23 @@
-<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="https://cloud.githubusercontent.com/assets/18081243/14840784/d105c716-0c7a-11e6-8687-d9eabda06f17.jpg" width="100%"></a>
+<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://www.epochweekly.com/github/wiki/images/header_bookshop_20160609-C.jpg" width="100%"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/book/%E7%BF%92%E8%BF%91%E5%B9%B3%E8%BB%8D%E6%94%B9%E6%8F%AD%E7%A7%98-6035271">
 <img src="https://github.com/adao-tsai/20160522/blob/gh-pages/images/AD_Book_20160605.jpg">
 </a>
+
+<a ID="book-032" href="http://shop.epochweekly.com/tw/book/江澤民逼習近平反目成仇-41637146" title="江澤民逼習近平反目成仇"><img  border="0" width="150"  alt="江澤民逼習近平反目成仇" src="http://epochweekly.ten01.net//uploads/covers/content_38-2016-02-16.jpg" /></a>
+<a ID="book-024" href="http://shop.epochweekly.com/tw/book/習江三次生死交鋒-86283711" title="習江三次生死交鋒"><img  border="0" width="150"  alt="習江三次生死交鋒" src="http://epochweekly.ten01.net//uploads/covers/content_55-2016-02-16.jpg" /></a>
+<a ID="book-036" href="http://shop.epochweekly.com/tw/book/王岐山佈陣-大-4564658" title="王岐山佈陣19大"><img  border="0" width="150"  alt="王岐山佈陣19大" src="http://epochweekly.ten01.net//uploads/covers/content_22-2016-02-12.jpg" /></a>
+<a ID="book-025" href="http://shop.epochweekly.com/tw/book/曾慶紅暗殺習近平-78513876" title="曾慶紅暗殺習近平"><img  border="0" width="150"  alt="曾慶紅暗殺習近平" src="http://epochweekly.ten01.net//uploads/covers/content_79-2016-02-16.jpg" /></a>
+<a ID="book-029" href="http://shop.epochweekly.com/tw/book/習近平南京宣戰江澤民-62030178" title="習近平南京宣戰江澤民 "><img  border="0" width="150"  alt="習近平南京宣戰江澤民 " src="http://epochweekly.ten01.net//uploads/covers/content_40-2016-02-16.jpg" /></a>
+<a ID="book-031" href="http://shop.epochweekly.com/tw/book/令計劃與習近平的兩次較量-62283566" title="令計劃與習近平的兩次較量"><img  border="0" width="150"  alt="令計劃與習近平的兩次較量" src="http://epochweekly.ten01.net//uploads/covers/content_39-2016-02-16.jpg" /></a>
+<a ID="book-028" href="http://shop.epochweekly.com/tw/book/習近平軍委布局內幕-23763445" title="習近平軍委布局內幕"><img  border="0" width="150"  alt="習近平軍委布局內幕" src="http://epochweekly.ten01.net//uploads/covers/content_41-2016-02-16.jpg" /></a>
+<a ID="book-034" href="http://shop.epochweekly.com/tw/book/逮捕江澤民-33815372" title="逮捕江澤民"><img  border="0" width="150"  alt="逮捕江澤民" src="http://epochweekly.ten01.net//uploads/covers/content_36-2016-02-12.jpg" /></a>
+<a ID="book-043" href="http://shop.epochweekly.com/tw/book/習近平軍改揭秘-6035271" title="習近平軍改揭秘"><img  border="0" width="150"  alt="習近平軍改揭秘" src="http://epochweekly.ten01.net//uploads/covers/content_87-2016-04-16.jpg" /></a>
+<a ID="book-041" href="http://shop.epochweekly.com/tw/book/全中國坐等出事-83785724" title="全中國坐等出事"><img  border="0" width="150"  alt="全中國坐等出事" src="http://epochweekly.ten01.net//uploads/covers/content_84-2016-03-20.jpg" /></a>
+<a ID="book-035" href="http://shop.epochweekly.com/tw/book/股市政變-李克強臨危受命-43453177" title="股市政變 - 李克強臨危受命"><img  border="0" width="150"  alt="股市政變 - 李克強臨危受命" src="http://epochweekly.ten01.net//uploads/covers/content_28-2016-02-12.jpg" /></a>
+<a ID="book-042" href="http://shop.epochweekly.com/tw/book/習近平大外交背後政治廝殺-40688583" title="習近平大外交背後的政治廝殺"><img  border="0" width="150"  alt="習近平大外交背後的政治廝殺" src="http://epochweekly.ten01.net//uploads/covers/content_85-2016-03-20.jpg" /></a>
+
+
 
 <a href="http://shop.epochweekly.com/tw/book/習近平軍改揭秘-6035271" target="_blank"><img border="0"  width="130"  alt="習近平軍改揭秘" title="習近平軍改揭秘" src="http://epochweekly.ten01.net//uploads/covers/content_87-2016-04-16.jpg" /></a>
 <a href="http://shop.epochweekly.com/tw/book/習近平大外交背後政治廝殺-40688583" target="_blank"><img border="0"  width="130"  alt="習近平大外交背後的政治廝殺" title="習近平大外交背後的政治廝殺" src="http://epochweekly.ten01.net//uploads/covers/content_85-2016-03-20.jpg" /></a>
