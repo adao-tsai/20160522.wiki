@@ -1,4 +1,4 @@
-<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://www.epochweekly.com/github/wiki/images/header_bookshop_20160609-C.jpg" width="100%"></a>
+<a href="https://d6rojcwfw6e31.cloudfront.net/cn/books/shop"><img src="http://www.epochweekly.com/github/20160522/wiki/images/header_bookshop_20160609-C.jpg" width="100%"></a>
 
 <a href="https://d6rojcwfw6e31.cloudfront.net/cn/book/%E7%BF%92%E8%BF%91%E5%B9%B3%E8%BB%8D%E6%94%B9%E6%8F%AD%E7%A7%98-6035271">
 <img src="https://github.com/adao-tsai/20160522/blob/gh-pages/images/AD_Book_20160605.jpg">
